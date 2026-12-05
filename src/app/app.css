@@ -1,0 +1,31 @@
+header {
+  background: #dbc2ff;
+  color: #fff;
+  padding: 20px 24px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ad4ea1;
+  color: #fff;
+  padding: 12px 24px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
