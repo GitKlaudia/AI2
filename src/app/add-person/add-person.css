@@ -1,0 +1,22 @@
+form {
+  padding: 20px;
+}
+
+.form-row {
+  margin-bottom: 10px;
+}
+
+.form-row label {
+  display: inline-block;
+  width: 120px;
+}
+
+button {
+  background: #dbc2ff;
+  padding: 5px 30px;
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+
